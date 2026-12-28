@@ -1,0 +1,9 @@
+html { background: #000; color: #cfcbc3; color-scheme: dark; font: 15px/1.65 ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, monospace; }
+body { margin: 0; }
+main { max-width: 62ch; margin: 0 auto; padding: 12vh 24px; }
+h1 { font-size: 26px; font-weight: 600; margin: 0 0 24px; color: #f4f1ea; }
+h2 { font-size: 15px; font-weight: 600; margin: 36px 0 6px; color: #f4f1ea; }
+p { margin: 0 0 12px; }
+p:last-child { margin-top: 48px; }
+a { color: #22e04a; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid #22e04a; outline-offset: 3px; }
